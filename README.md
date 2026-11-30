@@ -1,4 +1,4 @@
-# Mahek-Beg
+#mahekbeg
 Hi, I'm Mahek Beg! 👋
 
  BBA(CA) Student
